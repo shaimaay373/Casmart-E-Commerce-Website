@@ -1,0 +1,143 @@
+:root {
+
+    /**
+     * colors
+     */
+     --eerie-black: hsl(0, 0%, 9%);
+    --middle-blue-green: hsl(176, 35%, 63%);
+    --sonic-silver: hsl(0, 0%, 44%);
+    --eerie-black: hsl(0, 0%, 9%);
+    --ocean-green: hsl(148, 45%, 58%);
+    --candy-pink: hsl(356, 65%, 63%);
+    --cultured: hsl(0, 0%, 96%);
+    --white: hsl(0, 0%, 100%);
+    --black: hsl(0, 0%, 0%);
+}
+
+
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 7px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+.popup button[type="submit"] {
+    background-color:var(--middle-blue-green); /* Color for the "Add" or "Save Changes" button */
+    color: white;
+    cursor: pointer;
+}
+
+.popup button[type="button"] {
+    background-color: var(--candy-pink); /* Default color for the "Cancel" button */
+    color: black;
+    cursor: pointer;
+}
+.popup button:hover {
+    opacity: 0.8;
+}
+
+
+.popup input, .popup button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    
+}
+
+.dash-bar {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #3e4b5b;
+    color: #fff;
+    border-radius: 8px 8px 0 0;
+}
+.action-buttons-container{
+    flex-grow: 1;
+}
+/* Styles for product table */
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fff;
+}
+
+.product-table th, .product-table td {
+    padding: 12px 20px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.product-table th {
+    background-color: #3e4b5b;
+    color: white;
+}
+
+
+/* Additional styles for buttons */
+
+button {
+    cursor: pointer;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--middle-blue-green);
+    color: white;
+    font-size: 16px;
+}
+.taskbutton{
+    cursor: pointer;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--candy-pink);
+    color: white;
+    font-size: 16px;
+}
+.taskbutton:hover{
+    opacity: 0.8;
+}
+button:hover {
+    opacity: 0.8;
+}
+
+button:disabled {
+    background-color: #cccccc;
+}
+
+/* Popup form specific styles */
+.popup form {
+    display: flex;
+    flex-direction: column;
+}
+
+.popup form input {
+    margin-bottom: 12px;
+}
+
+.popup form button {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.popup form button[type="button"] {
+    background-color: #f44336;
+    color: white;
+}
